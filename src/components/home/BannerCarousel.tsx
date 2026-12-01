@@ -105,10 +105,10 @@ export default function BannerCarousel({ banners }: BannerCarouselProps) {
                 className="absolute inset-0 h-full w-full object-cover opacity-30"
               />
 
-              <div className="relative z-10 mx-auto flex h-full max-w-[1400px] flex-col justify-between p-6 md:px-10 md:py-16 ">
+              <div className="relative z-10 mx-auto flex h-full max-w-350 flex-col justify-between p-6 md:px-10 md:py-16 ">
                 {/* Headline + CTAs */}
                 <div className="flex items-start justify-between gap-6">
-                  <div className={isMobile ? "max-w-[210px]" : "max-w-xl"}>
+                  <div className={isMobile ? "max-w-52.5" : "max-w-xl"}>
                     <p className="text-[9px] tracking-[0.2em] text-stone-500 uppercase md:text-[10px]">
                       {tag}
                     </p>
